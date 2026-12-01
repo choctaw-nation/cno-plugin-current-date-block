@@ -3,7 +3,7 @@
  * Plugin Name: CNO Current Date Block
  * Plugin URI: https://github.com/choctaw-nation/cno-plugin-current-date-block
  * Description: Displays the current date in a block.
- * Version: 1.0.1
+ * Version: 1.1.0
  * Author: Choctaw Nation of Oklahoma
  * Author URI: https://www.choctawnation.com
  * Text Domain: cno
@@ -11,7 +11,7 @@
  * License URI: https://www.gnu.org/licenses/gpl-3.0.html
  * Requires PHP: 8.4
  * Requires at least: 7.1.0
- * Tested up to: 7.1.3
+ * Tested up to: 7.1.5
  *
  * @package ChoctawNation
  * @subpackage CurrentDateBlock

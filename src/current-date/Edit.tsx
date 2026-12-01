@@ -4,7 +4,15 @@ import type { BlockEditProps } from '@wordpress/blocks';
 import { PanelBody } from '@wordpress/components';
 import { SelectControl } from '@wordpress/ui';
 
-const allowedFormats = [ 'Y', 'Y-m-d', 'm/d/Y', 'M d', 'F j, Y', 'l, F j, Y' ];
+const allowedFormats = [
+	'Y',
+	'Y-m-d',
+	'm/d/Y',
+	'M d',
+	'F j, Y',
+	'l, F j, Y',
+	'F',
+];
 
 export default function Edit( {
 	attributes,
@@ -19,6 +27,7 @@ export default function Edit( {
 		label: format( allowedFormat, today ) + ` (${ allowedFormat })`,
 		value: allowedFormat,
 	} ) );
+	console.log( dateFormat );
 	return (
 		<>
 			<InspectorControls>
@@ -28,7 +37,7 @@ export default function Edit( {
 						value={ dateFormat }
 						items={ options }
 						onValueChange={ ( newFormat ) =>
-							setAttributes( { format: newFormat } )
+							setAttributes( { format: newFormat.value } )
 						}
 					/>
 				</PanelBody>
