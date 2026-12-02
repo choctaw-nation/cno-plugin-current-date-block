@@ -27,7 +27,7 @@ export default function Edit( {
 		label: format( allowedFormat, today ) + ` (${ allowedFormat })`,
 		value: allowedFormat,
 	} ) );
-	console.log( dateFormat );
+
 	return (
 		<>
 			<InspectorControls>
